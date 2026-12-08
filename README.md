@@ -7,14 +7,14 @@
 
 ### روش ۱: خودکار با GitHub Actions (بدون نصب چیزی)
 1. پروژه را در یک مخزن GitHub آپلود کن.
-2. تب **Actions ← Build Android APK ← Run workflow**.
+2. تب **Actions ← Build Android APK ← Run workflow**. (با هر push به شاخه `main` یا `master` هم خودکار اجرا می‌شود.)
 3. بعد از چند دقیقه، فایل `worklog-apk` (حاوی `app-debug.apk`) را از قسمت Artifacts دانلود کن.
 
 ### روش ۲: روی کامپیوتر خودت
-نیازمندی‌ها: Node 20+، JDK 17 یا 21، Android SDK (یا Android Studio)
+نیازمندی‌ها: Node 24+، JDK 21، Android SDK 37 (یا Android Studio 2026.1.4+)
 
 ```bash
-./build-apk.sh
+bash build-apk.sh
 # خروجی: android/app/build/outputs/apk/debug/app-debug.apk
 ```
 یا برای باز کردن در Android Studio: `npx cap open android`
