@@ -1,0 +1,9 @@
+{
+  "appId": "ir.worklog.app",
+  "appName": "ساعت‌کار",
+  "webDir": "dist",
+  "backgroundColor": "#0b1020",
+  "android": {
+    "allowMixedContent": false
+  }
+}
